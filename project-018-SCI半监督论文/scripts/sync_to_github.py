@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
-"""把 project-018 同步到 GitHub 仓库并推送。
+"""把 project-018 同步到半监督工作流仓库（banjiandu）并推送。
 
 范围写死：只同步本目录（project-018-SCI半监督论文），不含数据集、权重、
 其他项目、知识库与记忆。仓库是公开的，超出本目录的内容必须先问人。
@@ -21,9 +21,9 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-REMOTE = "https://github.com/ywk865699-ui/-.git"
+REMOTE = "https://github.com/ywk865699-ui/banjiandu.git"
 BRANCH = "main"
-CLONE_DIRNAME = "gh-push-018"
+CLONE_DIRNAME = "gh-push-banjiandu"
 IGNORE = {".ruff_cache", "__pycache__", ".pytest_cache", ".venv", "venv", ".mypy_cache"}
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]

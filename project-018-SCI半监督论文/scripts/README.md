@@ -18,10 +18,10 @@ Windows 上要装 chocolatey 才有 make。用 Python 脚本，跨平台，还�
 
 | 脚本 | 干什么 | 怎么跑 |
 |---|---|---|
-| `sync_to_github.py` | 把本项目同步到 `github.com/ywk865699-ui/-` 的 `main`，自动 commit + push | `D:/python/python.exe scripts/sync_to_github.py` |
+| `sync_to_github.py` | 把本项目同步到 `github.com/ywk865699-ui/banjiandu` 的 `main`（私有），自动 commit + push | `D:/python/python.exe scripts/sync_to_github.py` |
 
 - 只同步本目录；数据集、权重、其他项目**不在范围内**。
-- 克隆在 `缓存/gh-push-018/`，脚本负责建克隆、配身份、同步、提交、推送；**不 force push**。
+- 克隆在 `缓存/gh-push-banjiandu/`，脚本负责建克隆、配身份、同步、提交、推送；**不 force push**。
 - `--dry-run` 只同步到本地克隆；`-m "说明"` 自定义提交信息。
 - 仓库是公开的：往 018 以外扩范围前先问人。
 
