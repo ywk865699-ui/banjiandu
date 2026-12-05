@@ -1,0 +1,19 @@
+# 权重与数据集：不入库
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.nii
+*.nii.gz
+*.h5
+*.hdf5
+*.npz
+*.npy
+
+# 缓存与临时物
+__pycache__/
+*.pyc
+.ruff_cache/
+.pytest_cache/
+.venv/
+venv/

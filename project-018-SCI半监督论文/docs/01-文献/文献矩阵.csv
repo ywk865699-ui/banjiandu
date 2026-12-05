@@ -1,0 +1,4 @@
+﻿id,year,route,sub_route,supervision,datasets,label_ratio,backbone,key_module,loss,dice,hd95,code_url,read_status,verified,source_loc
+10.1109/tip.2025.3599783,2025,A,—,半监督,Kvasir;ISIC-2018;BrainMRI;TN3K;ACDC;LA;Pancreas,LA 5%,U-Net/V-Net [待核实],双网络交叉训练+不确定性伪标签+UPG/IFE/IC,—,90.36(LA 5%),6.35(LA 5%),—,速读,crossref_matched,p12 TABLE IV No.8
+10.1007/s10791-025-09896-5,2026,C,—,半监督,—,—,—,注意力反转特征扰动,—,—,—,—,筛过,crossref_matched,摘要级（仅摘要）
+10.32604/cmc.2024.056478,2025,C,—,半监督,—,—,—,随机增强+双教师,—,—,—,—,筛过,crossref_matched,摘要级（仅摘要）

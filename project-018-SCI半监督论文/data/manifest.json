@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "_说明": "数据实体不在本项目（留在 project-015）。本文件只记路径与校验和，用来证明实验用的是哪份数据、有没有被改过。sha256 在 T3.1 首次生成划分时填入，填之前一律为 null，不许估。",
+  "datasets": [
+    {
+      "name": "LA2018",
+      "path": "../project-015-BCP复现/inputs/LA/2018LA_Seg_Training Set/",
+      "format": "h5（mri_norm2.h5，image float32 z-score / label uint8 0-1）",
+      "cases": 100,
+      "shape": "约 183x140x88",
+      "source": "hf-mirror limberc/LA2018（UA-MT 预处理口径）",
+      "split_protocol": "80 训练 / 20 测试，与 project-014 一致",
+      "sha256": null,
+      "verified_at": null
+    },
+    {
+      "name": "ACDC",
+      "path_raw": "../project-015-BCP复现/inputs/ACDC_raw/",
+      "path_h5": "../project-015-BCP复现/inputs/ACDC/data/",
+      "format": "NIfTI → h5",
+      "cases": 100,
+      "slices": 1734,
+      "source": "公开镜像（MedOtter / mathpluscode）",
+      "known_issue": "镜像层数 7–10、分辨率 192²/216×256，与 BCP 官方 train_slices.list（索引到 18、256²）不兼容，必须自建划分",
+      "split_protocol": "待定（T3.1 自建，需先用官方 ACDC_10.pth 校准）",
+      "sha256": null,
+      "verified_at": null
+    }
+  ]
+}
