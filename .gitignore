@@ -17,3 +17,6 @@ __pycache__/
 .pytest_cache/
 .venv/
 venv/
+
+# 科研狗工作流运行时状态（模块/run/审计记录由项目自行决定是否入库）
+.research-dog/

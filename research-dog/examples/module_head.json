@@ -1,0 +1,24 @@
+{
+  "module_id": "medseg.head.seg",
+  "name": "Segmentation head",
+  "status": "registered",
+  "source": {
+    "paper": "example",
+    "repo": "https://github.com/example/seg-head",
+    "commit": "UNKNOWN",
+    "license": "UNKNOWN"
+  },
+  "contract": {
+    "input": "logits:[B,C,H,W]",
+    "output": "mask:[B,1,H,W]",
+    "assumptions": ["C is the number of classes including background"],
+    "contraindications": []
+  },
+  "dependencies": [],
+  "compatibility": {
+    "compatible_with": ["medseg.backbone.segresnet"],
+    "conflicts_with": []
+  },
+  "evidence": [],
+  "notes": "示例模块卡；不是已验证模块。"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "name": "科研狗工作流",
+  "description": "从论文到可验证模块的科研工程工作流；调研报告不在本仓库。",
+  "stages": [
+    {"id": "w1", "name": "找文献", "required_evidence": "paper_id 或 DOI 清单", "owner": "existing-skill"},
+    {"id": "w2", "name": "分析论文", "required_evidence": "方法结构/贡献/歧义审计", "owner": "paper2code-style + human"},
+    {"id": "w3", "name": "拆模块", "required_evidence": "module.json 与来源 commit", "owner": "module_pool"},
+    {"id": "w4", "name": "找 Baseline", "required_evidence": "官方代码/入口/评估定位", "owner": "nnU-Net/MONAI + human"},
+    {"id": "w5", "name": "方法组合", "required_evidence": "recipe.json 通过契约校验", "owner": "recipe validator"},
+    {"id": "w6", "name": "实验验证", "required_evidence": "run.json + logs + artifacts", "owner": "runner"},
+    {"id": "w7", "name": "结果保留", "required_evidence": "audit.json PASS + 人工复核", "owner": "audit + promote"},
+    {"id": "w8", "name": "论文写作", "required_evidence": "claim→evidence 对应", "owner": "Paper Doctor-style + human"}
+  ]
+}

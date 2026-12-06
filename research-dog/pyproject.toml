@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-dog"
+version = "0.1.0"
+description = "科研狗工作流：模块池、配方、实验捕获、审计与入库门禁"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+research-dog = "research_dog.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,17 @@
+{
+  "recipe_id": "demo.segresnet.seg",
+  "input": "image:[B,1,H,W]",
+  "output": "mask:[B,1,H,W]",
+  "pipeline": [
+    {
+      "module": "medseg.backbone.segresnet",
+      "input": "image:[B,1,H,W]",
+      "output": "logits:[B,C,H,W]"
+    },
+    {
+      "module": "medseg.head.seg",
+      "input": "logits:[B,C,H,W]",
+      "output": "mask:[B,1,H,W]"
+    }
+  ]
+}

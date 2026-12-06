@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "research-dog/run.schema.json",
+  "title": "Research Dog run record",
+  "type": "object",
+  "required": ["schema_version", "run_id", "status", "command", "started_at"],
+  "properties": {
+    "schema_version": {"type": "integer", "const": 1},
+    "run_id": {"type": "string"},
+    "status": {"enum": ["running", "succeeded", "failed", "timeout"]},
+    "command": {"type": "string"},
+    "seed": {"type": ["integer", "null"]},
+    "dataset": {"type": "string"},
+    "modules": {"type": "array", "items": {"type": "string"}},
+    "recipe": {"type": "string"},
+    "artifacts": {"type": "array"},
+    "exit_code": {"type": ["integer", "null"]},
+    "environment": {"type": "object"}
+  }
+}
